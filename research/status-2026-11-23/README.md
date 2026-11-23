@@ -1,6 +1,6 @@
 # CORTHEX-MEMORY 연구 현황 종합 (2026-11-23)
 
-이 문서는 오랑이(사용자님의 Orca 비서 봇)가 세 출처의 기록을 서로 대조해서 정리했어요. 기준 시각은 2026-11-23 13시 KST예요.
+이 문서는 오랑이(사용자님의 Orca 비서 봇)가 세 출처의 기록을 서로 대조해서 정리했어요. 기준 시각은 2026-11-23 12시 50분 무렵 KST예요.
 
 - Claude 쪽: Claude 데스크톱 프로젝트 CORHTEX-MEMORY의 스레드(메인 채팅, 「Review MEMORY and AGENT research status」, C2 스레드)와 Claude Code 세션 기록
 - Codex 쪽: Codex 데스크톱의 「CORTHEX-MEMORY (코덱스)」 스레드(11-17 12:07 ~ 11-23 10:08)와 결과 파일
