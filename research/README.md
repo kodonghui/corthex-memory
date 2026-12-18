@@ -6,5 +6,6 @@
 | 2026-11-30 | [논제 10 정리](topic-10-rules-vs-model-reading/README.md) | 규칙으로 계산하기와 모델이 읽기의 비교, 사실 추출의 정확도, 수치의 독립 대조 |
 | 2026-12-01 | [검색 예비 실험 둘 정리](search-prelim-bm25-vector-graph/README.md) | 한국어 BM25 토큰화 비교, BM25 + 벡터 + 그래프, 답변 정확도, 수치의 독립 대조 |
 | 2026-12-11 | [논제 09 정리](topic-09-memory-interface-and-false-reports/README.md) | 기억을 주는 방식 넷의 비교, 종료 상태 오류와 거짓 보고, 판정자 둘의 차이, 수치와 문장의 독립 대조 |
+| 2026-12-18 | [4단계 실험 2 정리: 승인의 인계](stage4-exp2-approval-handoff/README.md) | 인계 요약에 승인 기록을 더한 효과, 상태를 나타내는 칸이 빠진 승인 기록, 수치의 독립 대조 |
 
 새 현황 정리는 `status-YYYY-MM-DD/` 폴더로 더해요. 이전 정리는 고치지 않고 남겨요.
